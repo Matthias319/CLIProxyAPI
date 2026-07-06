@@ -8,6 +8,16 @@ It now also supports OpenAI Codex (GPT models) and Claude Code via OAuth.
 
 So you can use local or multi-account CLI access with OpenAI(include Responses)/Gemini/Claude-compatible clients and SDKs.
 
+## Fork-Hinweis (SRV-LLM01)
+
+Dies ist ein Fork von [`router-for-me/CLIProxyAPI`](https://github.com/router-for-me/CLIProxyAPI)
+(`Matthias319/CLIProxyAPI`), lokal geclont als Basis für das CDXN-Backend. Lokaler Patch:
+`fix(codex): classify known upstream failures` auf Branch `fix/codex-error-classification`
+(1 Commit vor `upstream/main`). Läuft **live als systemd-Service** `cliproxyapi.service` mit
+Binary `/usr/local/bin/cliproxyapi` und Config `/home/maetzgerlinux/.cli-proxy-api/config.yaml`
+(beides außerhalb dieses Repo-Checkouts) — Details: `docs/current-status.md`. Der Rest dieser
+README ist generische Upstream-Doku für den Codebase.
+
 ## Sponsor
 
 [![z.ai](https://assets.router-for.me/english-5-0.jpg)](https://z.ai/subscribe?ic=8JVLJQFSKB)
